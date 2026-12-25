@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Aishwarya Bachinad</title>
-<meta name="claude:search" content="Interactive resume and portfolio site for a business analyst working in AI automation. A slow wave of dots sits under the name, a rising line tells the career as a short story, and scrolling plays a story about cutting a chatbot's cost. Visitors ask sample ERP questions, swipe through project cards filtered by skill, explore a career timeline and play a small piano. Large type on black and white in the manner of a product launch page. Also called a personal website or online CV.">
+<meta name="claude:search" content="Interactive resume and portfolio site for a business analyst working in AI automation. In the banner, dots form linked clusters, then a rising column chart, then a stream through a glowing circle into three lanes. A rising line tells the career as a short story, and scrolling plays a story about cutting a chatbot's cost. Visitors ask sample ERP questions, swipe through project cards filtered by skill, explore a career timeline and play a small piano. Large type on black and white in the manner of a product launch page. Also called a personal website or online CV.">
 <meta name="description" content="Aishwarya Bachinad: strategy, operations, data and AI automation. Projects, experience and a working demo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#62626a,#a6a6ad);--tile:light-dark(#f5f5f7,#1a1a1c);--card:light-dark(#fff,#2a2a2d);--line:light-dark(#d5d5da,#3a3a3e);--red:light-dark(#c9152d,#ff6171);--hot:#ff4a5c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -17,9 +17,9 @@ nav{position:sticky;top:0;z-index:9;background:#0b0b0ceb;color:#f5f5f7;-webkit-b
 nav div{max-width:1120px;margin:auto;display:flex;align-items:center;gap:22px}nav a,nav button{min-height:48px;display:inline-flex;align-items:center;text-decoration:none;padding:0;white-space:nowrap}nav a:hover,nav button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}nav a:first-child{font-weight:600;margin-right:auto}
 nav i{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--hot);transform:scaleX(0);transform-origin:0 0}
 /* hero */
-.hero{background:#000;color:#f5f5f7;overflow:clip;padding-block:clamp(72px,13vh,140px) 0;text-align:center}
-h1{font-size:clamp(46px,9.4vw,116px)}.hero .sub{color:#d5d5da;margin:16px auto 0;max-width:34em;text-wrap:balance}
-.field{font-size:clamp(22px,3.1vw,38px);font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-top:18px;text-wrap:balance}
+.hero{background:#000;color:#f5f5f7;overflow:clip;padding-block:clamp(44px,8vh,88px) clamp(20px,4vh,44px);text-align:center;font-family:"Hanken Grotesk",Inter,system-ui,sans-serif}
+h1{font-size:clamp(21px,2.2vw,28px);font-weight:500;letter-spacing:-.01em}.hero .sub{color:#d5d5da;margin:16px auto 0;max-width:34em;text-wrap:balance}
+.field{font-size:clamp(38px,6vw,80px);font-weight:300;letter-spacing:-.035em;line-height:1.06;margin:14px auto 0;max-width:13em;text-wrap:balance}
 /* story */
 .story{background:#000;color:#f5f5f7;height:310vh;padding-block:0}
 .pin{position:sticky;top:48px;height:calc(100svh - 48px);max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-content:center;align-items:center}
@@ -52,7 +52,7 @@ dialog{border:0;border-radius:30px;padding:0;width:min(92vw,720px);max-height:88
 .rise{margin:48px 0 0;background:#000;color:#f5f5f7;border-radius:28px;overflow:hidden}.line{position:relative;margin-top:clamp(20px,3vw,34px)}.line svg{display:block;width:100%}.line button{position:absolute;transform:translate(-50%,-50%);min-width:56px;min-height:44px;padding:0 6px;font-size:17px;font-weight:600;color:#8b8b93;transition:color .6s;margin-top:-30px}.line .on{color:#f5f5f7}.line button:hover{color:#fff}
 .tale{padding:8px clamp(24px,5vw,64px) clamp(36px,4.6vw,60px);display:grid;grid-template-columns:1.05fr 1fr;gap:18px clamp(28px,5vw,72px);min-height:380px;align-content:start}.tale .role{grid-column:1/-1;color:#ff6171;font-size:16px;font-weight:600}.tale h3{font-size:clamp(31px,4.3vw,54px);letter-spacing:-.035em;line-height:1.06;text-wrap:balance}.tale .say2{font-size:clamp(18px,1.75vw,22px);line-height:1.5;color:#d5d5da}.tale .pill{margin-top:24px;background:#f5f5f7;color:#1d1d1f}.tale .pill:hover{background:#fff}@media(prefers-reduced-motion:no-preference){.fresh{animation:fresh .9s ease-out both}@keyframes fresh{from{opacity:0;transform:translateY(8px)}}}
 @media(max-width:760px){.line button{font-size:14px;min-width:44px;margin-top:-24px;padding:0}.tale{grid-template-columns:minmax(0,1fr);min-height:350px;gap:14px}.tale .pill{margin-top:18px}}
-#wave{display:block;width:100vw;margin:clamp(6px,2vh,24px) 0 0 calc(50% - 50vw);height:clamp(230px,40vh,400px)}
+#dots{display:block;width:100vw;margin:clamp(20px,4vh,40px) 0 0 calc(50% - 50vw);height:clamp(270px,43vh,460px)}
 .comic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px;margin-top:48px}.comic figure{margin:0}.comic .all{grid-column:1/-1}.comic svg{display:block;width:100%;border-radius:28px}.comic figcaption{font-size:19px;line-height:1.45;margin-top:16px;max-width:36em}.comic input{display:block;width:100%;height:44px;margin:4px 0 0;accent-color:#c9152d}.moral{font-size:clamp(20px,2.3vw,26px);line-height:1.45;margin-top:52px;max-width:33em}
 .off{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}.off>*{border-radius:28px;background:var(--card);padding:28px;overflow:hidden}.off p{color:var(--soft);margin-top:6px}.off .wide{grid-column:1/-1}
 .off>:first-child{display:flex;flex-direction:column}.keys{display:flex;position:relative;flex:1 0 clamp(170px,24vw,250px);margin-top:24px;gap:3px;background:#1d1d1f;padding:10px 6px 6px;border-radius:14px}.keys button{flex:1;background:#fff;color:#62626a;border-radius:0 0 8px 8px;display:flex;align-items:end;justify-content:center;padding:0 0 10px;font-size:14px}.keys .b{position:absolute;top:10px;width:7.4%;height:58%;transform:translateX(-50%);background:#1d1d1f;border:1px solid #000;border-top:0}.keys button:hover{background:#ffe3e6}.keys .b:hover{background:#4a4a50}.keys .hit,.keys .hit:hover{background:#ff4a5c}
@@ -69,7 +69,7 @@ footer{background:#000;color:#f5f5f7;text-align:center}footer h2{font-size:clamp
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <nav aria-label="Main"><div><a href="#top">Aishwarya<span class="nm">&nbsp;Bachinad</span></a><a href="#about">About</a><a href="#work">Work</a><a href="#career">Career</a><a href="#contact">Contact</a><button id="theme" type="button">Dark</button></div><i id="prog"></i></nav>
-<section class="hero" id="top"><h1>Aishwarya Bachinad</h1><p class="field" id="field">Strategy, operations, data and AI automation.</p><p class="sub">I started in business development, moved into data, and now I work on AI projects.</p><canvas id="wave" aria-hidden="true"></canvas></section>
+<section class="hero" id="top"><h1>Aishwarya Bachinad</h1><p class="field" id="field">Strategy, operations, data and AI automation.</p><p class="sub">I started in business development, moved into data, and now I work on AI projects.</p><canvas id="dots" aria-hidden="true"></canvas></section>
 <section id="about"><div class="in"><h2>How I got here.</h2><p class="sub">One thing kept leading to the next.</p>
 <div class="rise"><div class="line" id="line"></div><div class="tale" aria-live="polite"><p class="role" id="tr"></p><h3 id="th"></h3><div><p class="say2" id="tb"></p><button type="button" class="pill" id="tn"></button></div></div></div>
 </div></section>
@@ -214,13 +214,40 @@ const reach=()=>{const v=+$('reach').value;$('ring').setAttribute('r',v);all('.h
 const bowl=(x,y,c)=>`<path d="M${x-28} ${y}h56a28 24 0 0 1-56 0z" fill="#fff"/><path d="M${x-24} ${y}a24 15 0 0 1 48 0z" fill="${c}"/>`;
 $('s4').innerHTML=`<rect width="560" height="380" fill="#c9152d"/><path d="M52 34h268v312H52z" fill="#7f0b1b"/><path d="M42 24h268v312H42z" fill="#fff8ee"/><path d="M112 60h128" stroke="#33465f" stroke-width="10" stroke-linecap="round"/>${[[112,'#ffb648'],[184,'#9aa3ad'],[256,'#6fa04e']].map(([y,c],i)=>`<g opacity="${i===1?.45:1}"><circle cx="100" cy="${y+8}" r="35" fill="#f3e3cb"/>${bowl(100,y+4,c)}<path d="M156 ${y}h118M156 ${y+18}h76" stroke="#33465f" stroke-width="7" stroke-linecap="round"/></g>`).join('')}<path d="M148 193h140" stroke="#c9152d" stroke-width="7" stroke-linecap="round"/><g transform="rotate(7 440 190)"><rect x="362" y="42" width="156" height="296" rx="24" fill="#1d1d1f"/><rect x="372" y="54" width="136" height="272" rx="15" fill="#fff"/><path d="M372 69a15 15 0 0 1 15-15h106a15 15 0 0 1 15 15v97H372z" fill="#ffd873"/><circle cx="440" cy="112" r="44" fill="#e9a53c"/>${bowl(440,110,'#e0672b')}<path d="M396 190h88v40h-88z" fill="#c9152d"/><text x="440" y="218" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">% off</text><path d="M396 254h88M396 276h58" stroke="#c4c9d0" stroke-width="9" stroke-linecap="round"/></g>`;
 $('s5').innerHTML=`<rect width="1140" height="400" fill="#ffc470"/><circle cx="950" cy="104" r="54" fill="#fff0c9"/><path d="M0 250h90v-60h70v60h60v-96h88v96h420v-70h78v70h90v-110h80v110h164v100H0z" fill="#f5a552"/><path d="M0 338h1140v62H0z" fill="#b5532e"/>${shop(66,50,1.27,1)}${who(420,200,1,{...boss,arms:'wave',legs:1})}${[['#2b7fa8','bob','#8a5535'],['#fff','short','#c48a60'],['#5b3f7a','bob','#a9683f'],['#33465f','short','#8a5535'],['#e0672b','bob','#c48a60']].map(([t,c,k],i)=>who(566+i*88,214+(i%2)*6,.86,{top:t,cut:c,skin:k,legs:1,bag:i===1||i===4})).join('')}<g transform="translate(1000 262)"><path d="M-2 0h58v50H-2z" fill="#c9152d"/><path d="M4 64h72l16-54h14" fill="none" stroke="#1d1d1f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="86" r="19" fill="#fff" stroke="#1d1d1f" stroke-width="9"/><circle cx="100" cy="86" r="19" fill="#fff" stroke="#1d1d1f" stroke-width="9"/></g>`;
-/* ---------- calm dots: the wave under the name ---------- */
-{const stage=(cv,frame)=>{const x=cv.getContext('2d'),o={w:0,h:0,on:false,t:0,px:-999,py:-999,k:0};let raf=0,last=0;const loop=n=>{raf=0;o.t+=Math.min(50,n-last||16)/1000;last=n;x.clearRect(0,0,o.w,o.h);frame(x,o);if(o.on&&!calm)raf=requestAnimationFrame(loop)},kick=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+/* ---------- banner dots: people, then data, then AI (18-second loop) ---------- */
+{const DOTS=['#ffffff','#ffb3ba'],ACCENT='#ff4a5c'; /* banner colours: edit here */
+const stage=(cv,frame)=>{const x=cv.getContext('2d'),o={w:0,h:0,on:false,t:0};let raf=0,last=0;const loop=n=>{raf=0;o.t+=Math.min(50,n-last||16)/1000;last=n;x.clearRect(0,0,o.w,o.h);frame(x,o);if(o.on&&!calm)raf=requestAnimationFrame(loop)},kick=()=>{if(!raf)raf=requestAnimationFrame(loop)};
 new ResizeObserver(()=>{const d=Math.min(2,devicePixelRatio||1);o.w=cv.clientWidth;o.h=cv.clientHeight;cv.width=o.w*d;cv.height=o.h*d;x.setTransform(d,0,0,d,0,0);kick()}).observe(cv);
 new IntersectionObserver(e=>{o.on=e[0].isIntersecting;if(o.on)kick()}).observe(cv);return Object.assign(o,{kick})};
-const wv=$('wave'),tone=['#ffb3ba','#ff929c','#ff7280','#ff5767','#fa3f53','#ec2b43'];let mx=-999,my=-999,near=0;
-wv.onpointermove=e=>{const b=wv.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top;near=1};wv.onpointerleave=()=>near=0;
-stage(wv,(x,o)=>{if(o.px<0){o.px=mx;o.py=my}o.px+=(mx-o.px)*.06;o.py+=(my-o.py)*.06;o.k+=(near-o.k)*.04;const nx=Math.round(Math.max(46,Math.min(120,o.w/13))),nz=24;for(let j=0;j<nz;j++){const z=j/(nz-1),s=.55+z*z*.85,y0=o.h*(.16+z*z*.7);x.globalAlpha=.16+z*.84;x.fillStyle=tone[Math.min(5,j/4|0)];x.beginPath();for(let i=0;i<nx;i++){const u=i/(nx-1)-.5,X=o.w/2+u*o.w*1.3*s,v=(Math.sin(u*9+o.t*.6+z*2.4)+Math.sin(u*4.2-o.t*.42+z*5))*.6,l=Math.max(0,1-Math.hypot(X-o.px,(y0-o.py)*1.4)/190)*o.k,Y=y0-v*o.h*.07*s-l*l*30,q=(.75+z*1.15)*(1+l*.5);x.moveTo(X+q,Y);x.arc(X,Y,q,0,7)}x.fill()}x.globalAlpha=1});
+const N=180,HOLD=4.2,PART=6,TAU=Math.PI*2,FLOW=.4/HOLD;
+const COLS=[8,10,8,12,12,10,14,18,16,20,24,28]; /* dots per column, adds up to 180 */
+const rnd=i=>{const s=Math.sin(i*127.1+3.7)*43758.5453;return s-Math.floor(s)},ease=u=>{u=Math.max(0,Math.min(1,u));return u*u*u*(u*(u*6-15)+10)},mix=(a,b,k)=>a+(b-a)*k;
+const spot=[];COLS.forEach((n,c)=>{for(let k=0;k<n;k++)spot.push([c,k])});
+/* 1. nine clusters: number 4 is the centre, the rest sit around it, listed left to right */
+const RING=[180,135,225,90,null,270,45,315,0].map(a=>a===null?null:a*Math.PI/180);
+const hub=(o,c)=>{const a=RING[c];return a===null?[o.w/2,o.h*.5]:[o.w/2+Math.cos(a)*Math.min(o.w*.4,o.h*1.35),o.h*.5-Math.sin(a)*o.h*.37]};
+const size=o=>Math.min(o.h*.088,o.w*.062);
+const people=(o,i,t)=>{const c=i/20|0,k=i%20,[x,y]=hub(o,c),r=size(o)*Math.sqrt((k+.5)/20),a=k*2.39996+t*.12;return [x+Math.cos(a)*r,y+Math.sin(a)*r]};
+/* 2. twelve columns, two dots wide */
+const data=(o,i)=>{const [c,k]=spot[i],wide=Math.min(o.w*.86,1000),gap=o.h*.88/14,pair=Math.min(gap,wide/12*.32);return [o.w/2-wide/2+wide*(c+.5)/12+(k%2-.5)*pair,o.h*.95-(k>>1)*gap]};
+/* 3. scattered on the left, through the circle, three lanes on the right */
+const ring=o=>Math.min(o.h*.15,o.w*.1);
+const ai=(o,i,s)=>{let u=(i/3|0)/60+.004;const at=u+FLOW*Math.max(0,Math.min(HOLD,s));u=at-Math.floor(at)+FLOW*(s-Math.max(0,Math.min(HOLD,s)));
+const lane=i%3-1,cx=o.w/2,cy=o.h*.5,X=u*1.08-.04,r=ring(o);
+if(u<.5){const f=1-ease((u-.12)/.36);return [X*o.w+(rnd(i)-.5)*o.w*.09*f,cy+mix(lane*r*.45,(rnd(i+500)-.5)*o.h*.88,f)]}
+return [X*o.w,cy+lane*mix(r*.45,o.h*.24,ease((X*o.w-cx)/(r*2.6)))]};
+const FORMS=[people,data,ai];
+stage($('dots'),(x,o)=>{const T=o.t%(PART*3),p=T/PART|0,s=T-p*PART,q=(p+1)%3,move=Math.max(0,s-HOLD)/(PART-HOLD);
+const show=k=>k===p?1-ease(move*2):k===q?ease(move*2-1):0,time=k=>k===p?s:s-PART,w1=show(0),w3=show(2);
+if(w1>0){const d=size(o)*1.25,L=(a,b)=>{const A=hub(o,a),B=hub(o,b),l=Math.hypot(B[0]-A[0],B[1]-A[1])||1,m=Math.min(.45,d/l);return [mix(A[0],B[0],m),mix(A[1],B[1],m),mix(A[0],B[0],1-m),mix(A[1],B[1],1-m)]};
+const links=[0,1,2,3,5,6,7,8].map(c=>L(4,c)).concat([[0,1],[1,3],[3,6],[6,8],[8,7],[7,5],[5,2],[2,0]].map(([a,b])=>L(a,b)));
+x.globalAlpha=w1*.3;x.strokeStyle=DOTS[1];x.lineWidth=1;x.beginPath();links.forEach(l=>{x.moveTo(l[0],l[1]);x.lineTo(l[2],l[3])});x.stroke();
+x.fillStyle=ACCENT;links.forEach((l,n)=>{const u=(o.t*.42+rnd(n+40))%1;x.globalAlpha=w1*Math.sin(u*Math.PI);x.beginPath();x.arc(mix(l[0],l[2],u),mix(l[1],l[3],u),3.4,0,TAU);x.fill()})}
+if(w3>0){const r=ring(o)*(1+Math.sin(o.t*1.6)*.03),X=o.w/2,Y=o.h*.5,g=x.createRadialGradient(X,Y,r*.8,X,Y,r*2.3);g.addColorStop(0,ACCENT+'80');g.addColorStop(1,ACCENT+'00');x.globalAlpha=w3;x.fillStyle=g;x.beginPath();x.arc(X,Y,r*2.3,0,TAU);x.fill();x.fillStyle=ACCENT;x.beginPath();x.arc(X,Y,r,0,TAU);x.fill()}
+const R=Math.max(2,Math.min(3.4,o.h/115,o.w/170));
+for(let i=0;i<N;i++){const e=ease(move*1.25-rnd(i+90)*.25),a=FORMS[p](o,i,time(p)),b=move?FORMS[q](o,i,time(q)):a,X=mix(a[0],b[0],e),Y=mix(a[1],b[1],e),hot=spot[i][0]===11?(p===1?1-e:q===1?e:0):0;
+x.globalAlpha=1;x.fillStyle=DOTS[rnd(i+200)<.45?1:0];x.beginPath();x.arc(X,Y,R,0,TAU);x.fill();if(hot){x.globalAlpha=hot;x.fillStyle=ACCENT;x.beginPath();x.arc(X,Y,R+.3,0,TAU);x.fill()}}
+x.globalAlpha=1});
 }
 /* ---------- how I got here: edit the story here ---------- */
 {const C=[
